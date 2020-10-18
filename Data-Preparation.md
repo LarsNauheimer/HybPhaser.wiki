@@ -1,8 +1,6 @@
-**HybPiper Sequence Assembly**
+**HybPiper Sequence Assembly Pipeline**
 
-[HybPiper](https://github.com/mossmatters/HybPiper)
-
-([Johnson et al. 2016](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.3732/apps.1600016))
+[HybPiper](https://github.com/mossmatters/HybPiper) ([Johnson et al. 2016](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.3732/apps.1600016))
 
 HybPiper is an easy-to-use assembly pipeline for target capture data that requires the sequence reads and the taget sequences as input. 
 
