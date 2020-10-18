@@ -1,5 +1,7 @@
 **HybPiper Sequence Assembly**
+
 [HybPiper wiki](https://github.com/mossmatters/HybPiper/wiki)
+
 [Johnson et al. 2016](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.3732/apps.1600016)
 
 HybPhaser requires the outout files from the HybPiper assembly pipeline.
