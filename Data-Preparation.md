@@ -2,7 +2,7 @@
 
 [HybPiper wiki](https://github.com/mossmatters/HybPiper/wiki)
 
-[Johnson et al. 2016](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.3732/apps.1600016)
+([Johnson et al. 2016](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.3732/apps.1600016))
 
 HybPhaser requires the outout files from the HybPiper assembly pipeline.
 HybPiper is an easy-to-use assembly pipeline for target capture data and only requires the sequence reads and the taget sequences. 
