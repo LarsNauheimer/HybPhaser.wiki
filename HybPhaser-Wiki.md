@@ -1,6 +1,6 @@
-Welcome to the HybPhaser wiki!
+## Welcome to the HybPhaser wiki!
 
-**Overview**
+### **Overview**
 
 HybPhaser is a bioinformatics workflow for the detection and phasing of hybrids in target capture datasets. It is built as an extension to the HybPiper sequence assembly pipeline and consists of several R and command line scripts that are to be executed after a successful assembly using HybPiper. 
 
@@ -13,13 +13,15 @@ In the third part BBSplit is used to simultaneously map the sequence reads of se
 Finally, the newly generated read files can then be assembled using HybPiper and HybPhaser similar to the original read files. HybPhaser R scripts can then be used to combine sequence lists and generate a dataset of phased and non-phased accessions. Phylogenetic analysis of this combined dataset can then reveal the origin of hybrid taxa and reduce phylogenetic conflict for better resolved phylogenies. 
 
 
-Installation
+### Installation
 
-0. Preparation 
+### 0. Preparation 
 
-1. Assessment of SNPs
+### 1. Assessment of SNPs
 
-2. Clade association
+### 2. Clade association
 
-3. Phasing
+### 3. Phasing
+
+### 4. Merging datasets
 
