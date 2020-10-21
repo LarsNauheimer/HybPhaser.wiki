@@ -25,14 +25,54 @@ HybPhaser maps the sequence reads back onto the_de novo_ contig and generates a 
 Hybrid accessions contain sequence reads from both parental lineages. If there is sufficient divergence between the parental lineages, the reads can be associated with different clades by mapping them simultaneously to multiple references and recording to which they map best. HybPhaser applies this principle in two steps. First the association of reads with clades across the studied group is assessed by mapping reads from all accessions to several references representing clades. Samples that have reads associated with more than one clade can then be phased by mapping only to the relevant references and separating the read files accordingly. 
 
 
-### Installation
+### How to use HybPhaser
 
-### 0. Preparation 
+HybPhaser consists of two bash scripts and several R scripts that can be executed from tha main script. Four configuration scripts (one for each part) have to be adjusted before the ramaining R-scripts can be run in the main script. 
 
-### 1. Assessment of SNPs
+- **Main script**:  for the execution of all other R scripts
+- **Configuration scripts**: to adjust all necessary variables
+- **Sub-scripts**: to be left alone
 
-### 2. Clade association
+**Data preparation**
+1. run HybPiper
 
-### 3. Phasing
+**SNPs assessment**
+1. generate consensus sequences (bash)
 
-### 4. Merging datasets
+2. adjust config script 1 (R)
+
+3. run scripts for part 1 in main script (R)
+
+4. perform alignments and phylogenetic analyses
+
+**Clade association**
+
+5. extract mapped reads (bash, optional)
+
+6. adjust config script 2 for (R)
+
+7. run scripts for part 2 in main script (R)
+
+**Phasing**
+
+8. adjust config script 3 (R)
+
+9. run scripts for part 3 in main script (R)
+
+**Combine datasets**
+
+10. adjust config script 4 (R)
+
+11. run scripts for part 4 in main script (R)
+
+12. perform alignments and phylogenetic analyses
+
+
+
+
+
+
+
+
+
+
