@@ -19,7 +19,7 @@ Finally, the newly generated read files can then be assembled using HybPiper and
 **Mapping reads to _de novo_ contigs to detect heterozygosity**
 
 Target capture sequence assembly generally relies on _de novo_ assembly, which can lead to chimeric sequences in the presence of divergence between gene variants. While reference mapping can capture heterozygous sites by assigning ambiguity codes, it relies on a reference for sequence assembly. 
-HybPhaser maps the sequence reads back onto the_de novo_ contig and generates a consensus sequence that codes heterzygous sites (SNPs) with ambiguity codes. The assessment of SNPs across samples and genes can then be used to detect hybrids (high proportions of SNPs in most genes compared to other samples) and paralogous genes (higher prop. of SNPs in a single gene compared to other genes). 
+HybPhaser maps the sequence reads back onto the _de novo_ contig and generates a consensus sequence that codes heterozygous sites (SNPs) with ambiguity codes. The assessment of SNPs across samples and genes can then be used to detect hybrids (high proportions of SNPs in most genes compared to other samples) and paralogous genes (higher proportion of SNPs in a single gene compared to other genes). 
 
 **Phasing of reads by mapping to multiple references simultaneously**
 
@@ -28,7 +28,7 @@ Hybrid accessions contain sequence reads from both parental lineages. If there i
 
 ### How to use HybPhaser
 
-HybPhaser consists of two bash scripts and several R scripts that can be executed from tha main script. Four configuration scripts (one for each part) have to be adjusted before the ramaining R-scripts can be run in the main script. 
+HybPhaser consists of two bash scripts and several R scripts that can be executed from the main script. Four configuration scripts (one for each part) have to be adjusted before the remaining R-scripts can be run in the main script. 
 
 - **Main script**:  for the execution of all other R scripts
 - **Configuration scripts**: to adjust all necessary variables
