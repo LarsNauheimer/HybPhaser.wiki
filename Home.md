@@ -1,10 +1,11 @@
 ## Welcome to the HybPhaser wiki!
 
+Here you find instructions on how HybPhaser works, how you can install and run it. 
+
+
 ### **Overview**
 
-HybPhaser is a workflow for the detection and phasing of hybrids in target capture datasets. It is built as an extension to the HybPiper sequence assembly pipeline and consists of several R and command line scripts that are to be executed after a successful sequence assembly using HybPiper. 
-
-In the first part (SNPs assessment), HybPhaser is used to measure and assess heterozygous sites in the dataset to detect hybrid accessions and to optimize the dataset by reducing missing data and removing putative paralogs. Consensus sequences or contigs can be collated to generate sequence lists ready for alignment and phylogenetic analyses. 
+In the first part (SNPs assessment), HybPhaser is used to measure and assess heterozygous sites in the dataset to detect hybrid accessions as well as putative paralogous genes. It can further be used to optimize the dataset by reducing missing data and removing those putative paralogs. Finally, consensus sequences (HybPhaser) or _de novo_ contigs (HybPiper) can be collated to generate sequence lists ready for alignment and phylogenetic analyses. 
 
 In the second part (Clade association), the association of read towards divergent clades is assessed to detect hybrid accessions that can be phased into multiple accessions. The framework phylogeny is used to select suitable references for all major clades across the studies group. The software BBSplit is then used to simultaneously map sequence reads to all clade references recording the proportion of reads matching unambiguously to a single reference. HybPhaser R scripts facilitate running the BBSplit analysis and collate the results into a summary table in order to select suitable accessions that can be phased. 
 
@@ -18,7 +19,7 @@ Finally, the newly generated read files can then be assembled using HybPiper and
 **Mapping reads to _de novo_ contigs to detect heterozygosity**
 
 Target capture sequence assembly generally relies on _de novo_ assembly, which can lead to chimeric sequences in the presence of divergence between gene variants. While reference mapping can capture heterozygous sites by assigning ambiguity codes, it relies on a reference for sequence assembly. 
-HybPhaser maps the sequence reads back onto the_de novo_ contig and generates a consensus sequence that codes heterzygous/SNPs with ambiguity codes. The assessment of SNPs across samples and genes can then be used to detect hybrids (high proportions of SNPs in most genes compared to other samples) and paralogous genes (higher prop. of SNPs in a single gene compared to other genes). 
+HybPhaser maps the sequence reads back onto the_de novo_ contig and generates a consensus sequence that codes heterzygous sites (SNPs) with ambiguity codes. The assessment of SNPs across samples and genes can then be used to detect hybrids (high proportions of SNPs in most genes compared to other samples) and paralogous genes (higher prop. of SNPs in a single gene compared to other genes). 
 
 **Phasing of reads by mapping to multiple references simultaneously**
 
