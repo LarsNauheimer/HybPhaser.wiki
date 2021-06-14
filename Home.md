@@ -29,7 +29,7 @@ HybPhaser maps the sequence reads back onto the _de novo_ contig and generates a
 Hybrid accessions contain sequence reads from both parental lineages. If there is sufficient divergence between the parental lineages, the reads can be associated with different clades by mapping them simultaneously to multiple references and recording to which they map best. HybPhaser applies this principle in two steps. First the association of reads with clades across the studied group is assessed by mapping reads from all accessions to several references representing clades. Samples that have reads associated with more than one clade can then be phased by mapping only to the relevant references and separating the read files accordingly. 
 
 
-**Webinar**
+###Webinar###
 
 More explanations of the concepts used and the workflow itself can be found in this recording of a webinar: [BioCommons Webinar on HybPhaser 10/06/21](https://youtu.be/japXwTAhA5U) (apologies for the poor sound quality).
 
