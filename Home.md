@@ -2,7 +2,7 @@
 
 Here you find instructions on how HybPhaser works, how you can install and run it. 
 
-A preprint that demonstrats the application can be found on [bioRxiv](https://www.biorxiv.org/content/10.1101/2020.10.27.354589v1).
+A preprint that demonstrates the application can be found on [bioRxiv](https://www.biorxiv.org/content/10.1101/2020.10.27.354589v1).
 
 
 
