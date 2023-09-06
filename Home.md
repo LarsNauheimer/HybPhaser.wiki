@@ -2,7 +2,7 @@
 
 Here you find instructions on how HybPhaser works, how you can install and run it. 
 
-THe workflow is also published in APPS demonstrating its application [link to APPS](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.1002/aps3.11441).
+The workflow is also published in APPS demonstrating its application [link to APPS](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.1002/aps3.11441).
 
 
 
